@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]  *.pyo  *.pyd  *.so
+*.egg-info/
+.venv/  venv/  env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data — never commit raw/large datasets
+data/raw/
+data/processed/
+
+# Model artifacts
+outputs/
+*.bin  *.safetensors  *.pt  *.ckpt
+
+# HuggingFace cache
+.cache/  huggingface/
+
+# OS / IDE
+.DS_Store  .vscode/  .idea/
+*.log

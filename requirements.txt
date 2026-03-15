@@ -1,0 +1,15 @@
+torch
+torchvision
+transformers
+datasets
+evaluate
+seqeval
+pillow
+matplotlib
+numpy
+pandas
+scikit-learn
+tqdm
+jupyter
+ipykernel
+opencv-python
